@@ -18,5 +18,5 @@ But so far so good. As anybody who has studied both PHP and RoR knows, there are
 
 No worries though. Like anything else, all these differences can be learned over time. In the middle of my glorious, supposed to be living it up in slacker-ville, summer. Ah well. I’ll see all of you Rails folks on the help boards. I’ll be the guy with no tan and word “NEWBIE” tattooed to his forehead. Your help will be greatly appreciated.
 
- [1]: http://www.weedygarden.net/2007/06/29/i-think-ill-go-for-a-walk-outside-now/ "I think I'll go for a walk outside now"
+ [1]: /2007/06/29/i-think-ill-go-for-a-walk-outside-now/ "I think I'll go for a walk outside now"
  [2]: http://webgroup.nd.edu/ "Notre Dame Web Group"

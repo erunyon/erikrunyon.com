@@ -38,5 +38,5 @@ I’ve only tested this on my own account, so depending the number of sites you 
  [1]: http://gaug.es
  [2]: http://api.jquery.com/live/
  [3]: /demos/gauges-ipad/gauges.css
- [4]: javascript: (function() { var g   = document.createElement('script'); g.type  = 'text/javascript'; g.async = true; g.id    = 'gauges-script'; g.src = 'http://weedygarden.net/demos/gauges-ipad/gauges.js'; document.getElementsByTagName('head')[0].appendChild(g); })();
+ [4]: javascript: (function() { var g   = document.createElement('script'); g.type  = 'text/javascript'; g.async = true; g.id    = 'gauges-script'; g.src = 'https://erikrunyon.com/demos/gauges-ipad/gauges.js'; document.getElementsByTagName('head')[0].appendChild(g); })();
  [5]: http://twitter.com/orderedlist
