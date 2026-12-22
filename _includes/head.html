@@ -17,7 +17,6 @@
   <title>{{ meta_title }}</title>
   <meta name="author" content="{{ site.author }}">
   <meta name="description" content="{{ meta_description }}">
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   {% if page.keywords %}<meta name="keywords" content="{{ page.keywords }}">{% endif %}
   <link rel="canonical" href="{{ canonical }}">
   <meta name="twitter:card" content="summary">
@@ -41,10 +40,6 @@
     {% endcapture %}
     {{ include_to_scssify | scssify }}
   </style>
-  <!--[if lt IE 9]>
-    <script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
-    <script src="/js/respond.js" type="text/javascript"></script>
-  <![endif]-->
   <link href="{{ site.feed_rss }}" rel="alternate" title="{{ site.title }}" type="application/rss+xml">
   <link href="{{ site.snippets_rss }}" rel="alternate" title="{{ site.title }} Snippets" type="application/rss+xml">
   {% include analytics.html %}
