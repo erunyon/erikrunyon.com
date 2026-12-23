@@ -4,6 +4,7 @@
   {% assign meta_description = page.excerpt | strip_html | normalize_whitespace %}
   {% if meta_description.size > 160 %}{% assign meta_description = meta_description | truncate: 160, "" | split: " " | pop | join: " " | append: "…" %}{% endif %}
 {% endif %}
+{% if meta_description == nil and page.type == "category" %}{% capture meta_description %}Posts by {{ site.author }} in the “{{ page.title }}” category.{% endcapture %}{% endif %}
 {% if meta_description == nil or meta_description == "" %}{% assign meta_description = site.description %}{% endif %}
 {% assign meta_description = meta_description | escape_once %}
 {% if page.title %}{% capture meta_title %}{{ page.title }} | {{ site.title }}{% endcapture %}{% else %}{% assign meta_title = site.title %}{% endif %}
