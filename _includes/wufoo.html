@@ -14,6 +14,7 @@
   s.src = ('https:' == d.location.protocol ? 'https://' : 'http://') + 'www.wufoo.com/scripts/embed/form.js';
   s.onload = s.onreadystatechange = function() {
   var rs = this.readyState; if (rs) if (rs != 'complete') if (rs != 'loaded') return;
-  try { z2it0qw18gkyik = new WufooForm();z2it0qw18gkyik.initialize(options);z2it0qw18gkyik.display(); } catch (e) {}};
+  try { z2it0qw18gkyik = new WufooForm();z2it0qw18gkyik.initialize(options);z2it0qw18gkyik.display();
+  d.getElementById('wufooForm' + options.formHash).title = 'Contact form'; } catch (e) {}};
   var scr = d.getElementsByTagName(t)[0], par = scr.parentNode; par.insertBefore(s, scr);
   })(document, 'script');</script>
