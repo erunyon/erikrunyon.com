@@ -8,7 +8,7 @@ layout: null
   "feed_url": "{{ "/snippets.json" | prepend: site.url }}",
   "description": {{ site.description | jsonify }},
   "icon": "{{ "/images/theme/webclip-144.png" | prepend: site.url }}",
-  "favicon": "{{ "/favicon.png" | prepend: site.url }} ",
+  "favicon": "{{ "/favicon.png" | prepend: site.url }}",
   "expired": false,
   "items": [{%for post in site.categories['Snippet'] limit: 36 %}
     {
@@ -20,11 +20,11 @@ layout: null
     "url": "{{ post.url | prepend: site.url }}",
     "date_published": "{{ post.date | date_to_xmlschema }}",
     "date_modified": "{{ post.date | date_to_xmlschema }}",
-    "author": { "name": "{{ site.author }}"}}
     {% if post.image.size > 1 %}"image": "{{ post.image }}",{% endif %}
     {% if post.link.size > 1 %}"external_url": "{{ post.link }}",{% endif %}
     {% if post.banner.size > 1 %}"banner_image": "{{ post.banner }}",{% endif %}
     {% if post.tags.size > 1 %}"tags": {{ post.tags | jsonify }},{% endif %}
+    "author": { "name": "{{ site.author }}"}}
     {% if forloop.last == false %},{% endif %}
   {% endfor %}]
 }
