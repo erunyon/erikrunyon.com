@@ -21,7 +21,7 @@ layout: null
     "date_published": "{{ post.date | date_to_xmlschema }}",
     "date_modified": "{{ post.date | date_to_xmlschema }}",
     {% if post.image.size > 1 %}"image": "{{ post.image }}",{% endif %}
-    {% if post.link.size > 1 %}"external_url": "{{ post.link }}",{% endif %}
+    {% if post.external.size > 0 %}"external_url": {{ post.external | jsonify }},{% endif %}
     {% if post.banner.size > 1 %}"banner_image": "{{ post.banner }}",{% endif %}
     {% if post.tags.size > 1 %}"tags": {{ post.tags | jsonify }},{% endif %}
     "author": { "name": "{{ site.author }}"}}
