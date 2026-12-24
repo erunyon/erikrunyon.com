@@ -1,5 +1,5 @@
-{% if page.date %}{% capture time %}{{ page.date_time_html }}{% endcapture %}{% endif %}
-{% if post.date %}{% capture time %}{{ post.date_time_html }}{% endcapture %}{% endif %}
+{% if page.date %}{% capture time %}<time class="entry-date" datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%b %-d, %Y" }}</time>{% endcapture %}{% endif %}
+{% if post.date %}{% capture time %}<time class="entry-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% endcapture %}{% endif %}
 
-{% if page.updated %}{% capture updated %}{{ page.date_time_updated_html }}{% endcapture %}{% endif %}
-{% if post.updated %}{% capture updated %}{{ post.date_time_updated_html }}{% endcapture %}{% endif %}
+{% if page.updated %}{% capture updated %}<time class="updated" datetime="{{ page.updated | date: "%Y-%m-%d" }}">Updated {{ page.updated | date: "%b %-d, %Y" }}</time>{% endcapture %}{% endif %}
+{% if post.updated %}{% capture updated %}<time class="updated" datetime="{{ post.updated | date: "%Y-%m-%d" }}">Updated {{ post.updated | date: "%b %-d, %Y" }}</time>{% endcapture %}{% endif %}
