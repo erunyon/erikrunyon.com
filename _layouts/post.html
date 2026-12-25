@@ -14,8 +14,8 @@ bodyclass: post
     <p class="meta">
       {% include post/author.html %}
       {% include post/date.html %}{% if updated %}{{ updated }}{% else %}{{ time }}{% endif %}
-      {% include post/categories.html %}
     </p>
+    {% include post/categories.html %}
 
     <ul class="meta pagination">
       {% if page.previous.url %}<li><a class="basic-alignment left prev" href="{{page.previous.url}}" title="Previous Post: {{page.previous.title}}">&laquo; {{page.previous.title}}</a></li>{% endif %}
