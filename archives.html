@@ -1,0 +1,12 @@
+---
+title: Archives
+description: Posts by Erik Runyon, listed by year.
+layout: default
+---
+<h1 class="entry-title">Archives</h1>
+<ul class="posts">
+  {% assign years = site.pages | where: "type", "year" | sort: "url" | reverse %}
+  {% for year in years %}
+    <li><a href="{{ year.url }}">{{ year.date | date: "%Y" }}</a></li>
+  {% endfor %}
+</ul>

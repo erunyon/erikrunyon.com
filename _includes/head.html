@@ -5,9 +5,10 @@
   {% if meta_description.size > 160 %}{% assign meta_description = meta_description | truncate: 160, "" | split: " " | pop | join: " " | append: "…" %}{% endif %}
 {% endif %}
 {% if meta_description == nil and page.type == "category" %}{% capture meta_description %}Posts by {{ site.author }} in the “{{ page.title }}” category.{% endcapture %}{% endif %}
+{% if page.type == "year" %}{% assign archive_year = page.date | date: "%Y" %}{% capture meta_description %}Posts by {{ site.author }} from {{ archive_year }}.{% endcapture %}{% endif %}
 {% if meta_description == nil or meta_description == "" %}{% assign meta_description = site.description %}{% endif %}
 {% assign meta_description = meta_description | escape_once %}
-{% if page.title %}{% capture meta_title %}{{ page.title }} | {{ site.title }}{% endcapture %}{% else %}{% assign meta_title = site.title %}{% endif %}
+{% if page.type == "year" %}{% capture meta_title %}Posts from {{ archive_year }} | {{ site.title }}{% endcapture %}{% elsif page.title %}{% capture meta_title %}{{ page.title }} | {{ site.title }}{% endcapture %}{% else %}{% assign meta_title = site.title %}{% endif %}
 {% if page.image %}{% capture meta_image %}{{ site.url }}/{{ page.image }}{% endcapture %}{% else %}{% capture meta_image %}{{ site.url }}/images/theme/webclip-144.png{% endcapture %}{% endif %}
 {% capture canonical %}{{ site.url }}{% if site.permalink contains '.html' %}{{ page.url }}{% else %}{{ page.url | remove:'index.html' }}{% endif %}{% endcapture %}
 <!DOCTYPE html>
