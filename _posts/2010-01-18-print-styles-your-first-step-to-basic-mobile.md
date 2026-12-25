@@ -33,13 +33,13 @@ Next up are links. Links in your content are part of the story. Be sure to inclu
 
 <pre>#content a:link:after {content:" [" attr(href) "] "; font-size:90%;}</pre>
 
-Setting up a print stylesheet is not a difficult undertaking and should be part of every design. It's a great way to help your users. <strike>If you're curious, you can [view the print stylesheet for this site][3] to see how little css it takes to achieve a basic print style</strike>.
+Setting up a print stylesheet is not a difficult undertaking and should be part of every design. It's a great way to help your users. <strike>If you're curious, you can view the print stylesheet for this site to see how little css it takes to achieve a basic print style</strike>.
 
 ## Other Resources
 
 *   [Printing Web documents and CSS][4]
 *   [CSS-Tricks Finally Gets A Print Stylesheet | CSS-Tricks][5]
-*   <strike>[printFancy][6]</strike>
+*   <strike>printFancy</strike>
 
 If you're a higher-ed developer, you can find some higher-ed specifics:
 
@@ -50,10 +50,8 @@ If you're a higher-ed developer, you can find some higher-ed specifics:
 
  [1]: /2010/01/when-m-dot-is-not-an-option/
  [2]: /images/2010/print-full.png "View Print Style"
- [3]: /wp-content/themes/weedy-beta/css/print.css
  [4]: http://css-discuss.incutio.com/?page=PrintStylesheets
  [5]: http://css-tricks.com/css-tricks-finally-gets-a-print-stylesheet/
- [6]: http://printfancy.com/
  [7]: http://doteduguru.com/id3876-dont-loose-your-identity-create-an-effective-print-style-sheet.html
  [8]: http://cuwebd.ning.com/group/css/forum/topics/1763934:Topic:29074
  [9]: /images/2010/print-dialog.png

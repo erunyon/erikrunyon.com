@@ -29,7 +29,7 @@ I’m not going to go too in-depth here. You can [view the CSS for yourself][3].
 
 If you’re interested in trying it out, drag the link below to your bookmarks and sync it to your iPad. Then when you visit Gaug.es on your iPad, select that bookmark from your bookmarks menu and it will load the CSS which is hosted here.
 
-[**Gaug.es/iPad**][4] <– Drag that link to your bookmarks.
+<del>**Gaug.es/iPad**</del> <– Drag that link to your bookmarks.
 
 I’ve only tested this on my own account, so depending the number of sites you have set up in Gaug.es, your mileage may vary. Feel free to let me know if you run into any issues. Also, please note that I am NOT a designer, so this is not going to look as good as an [@orderedlist][5] styled layout.
 
@@ -38,5 +38,4 @@ I’ve only tested this on my own account, so depending the number of sites you 
  [1]: http://gaug.es
  [2]: http://api.jquery.com/live/
  [3]: /demos/gauges-ipad/gauges.css
- [4]: javascript: (function() { var g   = document.createElement('script'); g.type  = 'text/javascript'; g.async = true; g.id    = 'gauges-script'; g.src = 'https://erikrunyon.com/demos/gauges-ipad/gauges.js'; document.getElementsByTagName('head')[0].appendChild(g); })();
- [5]: http://twitter.com/orderedlist
+ [5]: https://twitter.com/orderedlist
