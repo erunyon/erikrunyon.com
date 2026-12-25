@@ -38,7 +38,7 @@ Setting up a print stylesheet is not a difficult undertaking and should be part 
 ## Other Resources
 
 *   [Printing Web documents and CSS][4]
-*   [CSS-Tricks Finally Gets A Print Stylesheet | CSS-Tricks][5]
+*   [CSS-Tricks Finally Gets A Print Stylesheet \| CSS-Tricks][5]
 *   <strike>printFancy</strike>
 
 If you're a higher-ed developer, you can find some higher-ed specifics:
