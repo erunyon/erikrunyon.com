@@ -46,7 +46,7 @@ If you're a higher-ed developer, you can find some higher-ed specifics:
 *   [Don't lose your identity - Create an effective print style sheet][7]
 *   [Print Stylesheets‚ University Web Developers][8]
 
-** By default, browsers don't print background colors or images. Here's a section of the print dialog in Firefox. Note that these check boxes are off by default.* ![Print Dialog][9]
+*\* By default, browsers don't print background colors or images. Here's a section of the print dialog in Firefox. Note that these check boxes are off by default.* ![Print Dialog][9]
 
  [1]: /2010/01/when-m-dot-is-not-an-option/
  [2]: /images/2010/print-full.png "View Print Style"

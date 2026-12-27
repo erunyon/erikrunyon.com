@@ -43,7 +43,7 @@ For screen and basic mobile, I’m using:
 
 If recent trends tell us anything, it’s that an increasing percentage of web users are going to be accessing our sites on small screens. As developers, it’s our responsibility to to give at least a passing nod to these users and give them a pleasant experience. Offering basic mobile styles is the first step.
 
-<div class="note">
+<div class="note" markdown="1">
 
 Two of the easiest way to test your newly crafted mobile view:
 
