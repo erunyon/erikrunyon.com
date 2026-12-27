@@ -2,7 +2,7 @@
 layout: post
 title: "See No Evil: Hidden Content and Accessibility"
 date: 2019-03-07
-categories: [Snippet, Web Development, a11y]
+categories: [Snippet, Web Development, Accessibility]
 external: https://cloudfour.com/thinks/see-no-evil-hidden-content-and-accessibility/
 ---
 

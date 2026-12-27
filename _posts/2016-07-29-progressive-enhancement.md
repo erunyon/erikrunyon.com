@@ -2,7 +2,7 @@
 layout: post
 title: Progressive Enhancement
 date: 2016-07-29
-categories: [Web Development, The Shift, a11y]
+categories: [Web Development, The Shift, Accessibility]
 ---
 Progressive Enhancement can mean different things to different developers. To me, it means building in a way that doesn't lock out devices or browsers from consuming the primary content of a site. Let's get into some specifics.<!-- more -->
 
