@@ -18,8 +18,8 @@ bodyclass: post
     {% include post/categories.html %}
 
     <ul class="meta pagination">
-      {% if page.previous.url %}<li><a class="basic-alignment left prev" href="{{page.previous.url}}" title="Previous Post: {{page.previous.title}}">&laquo; {{page.previous.title}}</a></li>{% endif %}
-      {% if page.next.url %}<li><a class="basic-alignment right next" href="{{page.next.url}}" title="Next Post: {{page.next.title}}">{{page.next.title}} &raquo;</a></li>{% endif %}
+      {% if page.previous.url %}<li><a class="basic-alignment left prev" href="{{page.previous.url}}" title="Previous Post: {{page.previous.title | escape_once}}">&laquo; {{page.previous.title}}</a></li>{% endif %}
+      {% if page.next.url %}<li><a class="basic-alignment right next" href="{{page.next.url}}" title="Next Post: {{page.next.title | escape_once}}">{{page.next.title}} &raquo;</a></li>{% endif %}
     </ul>
   </footer>
 </article>
