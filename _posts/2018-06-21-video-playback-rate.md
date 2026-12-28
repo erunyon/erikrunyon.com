@@ -2,7 +2,7 @@
 layout: post
 title: "Video Playback Rate"
 date: 2018-06-21
-categories: Web Development
+categories: [Web Development]
 ---
 As a web developer who likes to keep up with all the latest and greatest in our profession, I find it difficult consume all of the media I've saved for later viewing or listening. I listen to all podcasts at 2x with little trouble. But what about videos?<!-- more -->
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Web Accessibility and Autism"
 date: 2018-12-11T08:21:37-05:00
-categories: [Snippet, Web Development, a11y]
+categories: [Snippet, Web Development, Accessibility]
 external: https://www.maxability.co.in/2018/12/web-accessibility-autism/
 ---
 

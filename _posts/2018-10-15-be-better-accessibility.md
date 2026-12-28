@@ -2,7 +2,7 @@
 layout: post
 title: "Be Better: Accessibility"
 date: 2018-10-15T13:53:28-04:00
-categories: [Snippet, Web Development, a11y]
+categories: [Snippet, Web Development, Accessibility]
 external: https://seesparkbox.com/foundry/website_accessibility_through_responsive_web_design
 ---
 > Everything is broken. And it’s broken because we broke it.
