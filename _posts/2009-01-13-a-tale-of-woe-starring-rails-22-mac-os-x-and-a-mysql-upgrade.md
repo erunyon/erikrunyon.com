@@ -11,7 +11,7 @@ If you've used Rails 2.1 at all, you will no doubt be aware due to the incessant
 
 While trying to figure out what was going on, a couple of things became apparent. If I moved tests around or deleted specific tests (mainly update and destroy tests), it caused previously failing tests to pass. Also, setting "self.use\_transactional\_fixtures" to false in "test_helper.rb" caused most tests to pass. As I was checking on that further in one of my apps (one that I didn't delete all the comments from), I noticed this:
 
-> "Every Active Record database supports transactions except MyISAM tables in MySQL.† Turn off transactional fixtures in this case; however, if you don't care one way or the other, switching from MyISAM to InnoDB tables is recommended."
+> "Every Active Record database supports transactions except MyISAM tables in MySQL. Turn off transactional fixtures in this case; however, if you don't care one way or the other, switching from MyISAM to InnoDB tables is recommended."
 
 Cue the lightbulb.
 

@@ -44,7 +44,7 @@ Setting up a print stylesheet is not a difficult undertaking and should be part 
 If you're a higher-ed developer, you can find some higher-ed specifics:
 
 *   [Don't lose your identity - Create an effective print style sheet][7]
-*   [Print Stylesheets‚ University Web Developers][8]
+*   [Print Stylesheets - University Web Developers][8]
 
 *\* By default, browsers don't print background colors or images. Here's a section of the print dialog in Firefox. Note that these check boxes are off by default.* ![Print Dialog][9]
 
