@@ -8,6 +8,7 @@ categories:
 ---
 One of the first complaints many voiced when Leopard was released was the transparent menu bar. I am well aware that there are a [couple][1] of [applications][2] out there that will fix this, but there’s also a rather simple way if you have access to an image editor.
 <!-- more -->
+
 Here’s what my menu bar looked like with the transparency:  
 ![Default menu bar][3]
 
