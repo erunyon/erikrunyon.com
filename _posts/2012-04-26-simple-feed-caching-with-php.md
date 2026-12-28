@@ -17,6 +17,7 @@ It basically works like this:
 4.  If the remote source is a-ok, it will pull a fresh copy and save it to a “cache” folder
 5.  If remote source is unavailable or too slow, the class will fall-back to the expired (cached) file
 <!-- more -->
+
 Since I’m dealing with a variety of data sources, I’m doing most of my error handling in the calling function and not the class. And the reason I have it fall-back to the cached file, even if it’s technically expired is because in the use-case of this site, it’s better to have outdated data than nothing at all.
 
 If any PHP gurus feel inclined to look it over, please make suggestions for changes or improvements. Feedback would be welcome. Feel free to leave comments here or [fork it on GitHub][3]. If you use it in a production site and it causes servers explode, I will deny any knowledge of the scripts existence, so use at your own risk.

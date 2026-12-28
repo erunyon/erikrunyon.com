@@ -13,6 +13,7 @@ Do you have a laundry list of tech goals? I sure do. It goes something like this
 3.  Improve my PHP5 skills ($kiLlZ? I have no idea)
 4.  Improve my javascript abilities
 <!-- more -->
+
 The last two won’t be so bad. It’s the first two that are going to take the most time and commitment. Winter? No problem. It gets dark early, the kids go to sleep around 7-8pm and that leaves a couple of hours in the evening to spend on a specific task.
 
 Not in the summer. No sir-ee.

@@ -37,7 +37,7 @@ After a bit of practice, I found that I could very quickly navigate and interact
 
 [<img class="alignright size-medium wp-image-392" title="University of Notre Dame composite" src="/images/2012/nd-composite-300x256.jpg" alt="University of Notre Dame composite" />][11] Finally, lets discuss the capabilities of the browser. First off, it’s a [NetFront][12] NX v2.1 browser which uses [WebKit][13] as the engine. Even though [not all WebKit’s are created equal][14], this bodes well for the future of the browser. The actual screen resolution is 854 x 480 @ 158 ppi 16:9 (slightly larger than the Wii’s 800px Opera browser), but reports as 980px *if there is no meta viewport specified*. As in most new devices these days, Flash does not exist.
 
-**html5test**: 258 and 4 bonus points
+**html5test**: 258 and 4 bonus points<br>
 Of note, it scores 0 on Microdata, Web applications, Workers and Local multimedia. It does not support Geolocation, but does support Device Orientation (even though it can only use it in landscape). For Storage, we get Session Storage and Local Storage, but not IndexDB or Web SQL Database.
 
 **User Agent**: Mozilla/5.0 (Nintendo WiiU) AppleWebKit/534.52 (KHTML, like Gecko) NX/2.1.0.8.21 NintendoBrowser/1.0.0.7494.US
