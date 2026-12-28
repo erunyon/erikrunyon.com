@@ -20,8 +20,9 @@ I’m running the standard MacOSX package install from [mysql.com][2] (Mac OS X 
 4.  Install the ruby gem: 
     <pre>export ARCHFLAGS="-arch x86_64" ; gem install mysql -- --with-mysql-config=/usr/local/mysql/bin/mysql_config</pre>
     
-    (use the correct path to your MySQL config file. If you installed mysql with MacPorts, it will be in /opt somewhere).</li> </ol> 
-    The problem turned out to be that RVM was not installing the x86_64 version of Ruby 1.9. And if Ruby’s architecture doesn’t match MySQL’s, then you have problems. Once they match, then it’s back to Ruby bliss.
+    (use the correct path to your MySQL config file. If you installed mysql with MacPorts, it will be in /opt somewhere).
+
+The problem turned out to be that RVM was not installing the x86_64 version of Ruby 1.9. And if Ruby’s architecture doesn’t match MySQL’s, then you have problems. Once they match, then it’s back to Ruby bliss.
 
  [1]: http://rvm.beginrescueend.com/
  [2]: http://dev.mysql.com/downloads/
