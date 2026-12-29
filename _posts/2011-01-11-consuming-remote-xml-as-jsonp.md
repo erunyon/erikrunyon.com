@@ -20,11 +20,27 @@ Notre Dame’s mobile site ([m.nd.edu][3]) is built solely on remote data. Every
 
 The majority of the external feeds utilized by m.nd.edu are XML/RSS, so this presents a problem when the app needs JSONP. The easiest solution is to make use of a proxy script which creates JSONP from a XML feed. Here’s the rough-draft:
 
-<pre><code class="php"> &lt;?php header('content-type: application/json; charset=utf-8'); if( strlen($_GET["feed"]) &gt;= 13 ) { $xml = file_get_contents(urldecode($_GET["feed"])); if($xml) { $data = @simplexml_load_string($xml, "SimpleXMLElement", LIBXML_NOCDATA); $json = json_encode($data); echo isset($_GET["callback"]) ? "{$_GET['callback']}($json)" : $json; } } ?&gt; </code></pre>
+<pre><code class="php">&lt;?php
+header('content-type: application/json; charset=utf-8');
+if( strlen($_GET["feed"]) &gt;= 13 ) {
+  $xml = file_get_contents(urldecode($_GET["feed"]));
+  if($xml) {
+    $data = @simplexml_load_string($xml, "SimpleXMLElement", LIBXML_NOCDATA);
+    $json = json_encode($data);
+    echo isset($_GET["callback"]) ? "{$_GET['callback']}($json)" : $json;
+  }
+}
+?&gt;</code></pre>
 
 So what we have here is fairly basic. First off, the script is set to respond with the content type of “application/json”. PHP gets the XML from the remote source, then converts it to a SimpleXML object. This object can then be converted to JSON using the [json_encode() function][6] which has been available since PHP 5.2.1. The script outputs plain JSON. If a callback function is specified, it will wrap the output in the callback. I wouldn’t recommend using this as-is in production as it’s lacking some error-checking, but it’s enough to get started. At this point, you can use it with jQuery like so:
 
-<pre><code class="javascript"> $.getJSON("http://yoursite.com/xml2json.php?callback=?", {feed:"http://agency.nd.edu/agencynd-team.xml"}, function(data) { // process data here } }); </code></pre>
+<pre><code class="javascript">$.getJSON(
+  "http://yoursite.com/xml2json.php?callback=?",
+  {feed:"http://agency.nd.edu/agencynd-team.xml"},
+  function(data) {
+    // process data here
+  }
+});</code></pre>
 
 So there you have it. We can now consume remote XML data using javascript. If anyone more familiar with PhoneGap knows of an easier/better way of dealing with this kind of a problem, please share.
 
