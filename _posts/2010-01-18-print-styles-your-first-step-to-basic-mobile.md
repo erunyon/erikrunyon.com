@@ -50,8 +50,8 @@ If you're a higher-ed developer, you can find some higher-ed specifics:
 
  [1]: /2010/01/when-m-dot-is-not-an-option/
  [2]: /images/2010/print-full.png "View Print Style"
- [4]: http://css-discuss.incutio.com/?page=PrintStylesheets
+ [4]: https://web.archive.org/web/20100310220437/http://css-discuss.incutio.com/?page=PrintStylesheets
  [5]: http://css-tricks.com/css-tricks-finally-gets-a-print-stylesheet/
  [7]: http://doteduguru.com/id3876-dont-loose-your-identity-create-an-effective-print-style-sheet.html
- [8]: http://cuwebd.ning.com/group/css/forum/topics/1763934:Topic:29074
+ [8]: https://web.archive.org/web/20101214071625/http://cuwebd.ning.com/group/css/forum/topics/1763934:Topic:29074
  [9]: /images/2010/print-dialog.png
