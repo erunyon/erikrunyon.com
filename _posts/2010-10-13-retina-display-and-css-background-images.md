@@ -62,7 +62,7 @@ I think we can all agree that looks much better. Is this something I’ll use on
 
 * <a href="http://www.w3.org/TR/css3-mediaqueries/">W3C Media Queries</a>
 * <a href="http://webkit.org/blog/55/high-dpi-web-sites/">High DPI Web Sites</a>
-* <a href="http://aralbalkan.com/3331">How to make your web content look stunning on the iPhone 4′s new Retina display</a>
+* <a href="http://aralbalkan.com/3331">How to make your web content look stunning on the iPhone 4’s new Retina display</a>
 
  [1]: http://m.nd.edu
  [2]: http://www.apple.com/iphone/features/retina-display.html
