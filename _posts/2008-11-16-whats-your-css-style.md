@@ -62,7 +62,7 @@ a:link, a:visited {
 
 You can see two differences here. The closing brace is tabbed in with the declarations, and he puts a space between the declaration and the values, as Boag does not.
 
-Now we'll get into some developers using single line declarations. First off is [Eric Meyer][4]. You'll notice he does ‚Äòmostly' single line. The body declaration is broken over a couple of lines. If you scan through the css at meyerweb, you'll see several instances of that treatment. Eric also does the space between the declaration and the value.
+Now we'll get into some developers using single line declarations. First off is [Eric Meyer][4]. You'll notice he does 'mostly' single line. The body declaration is broken over a couple of lines. If you scan through the css at meyerweb, you'll see several instances of that treatment. Eric also does the space between the declaration and the value.
 
 <pre><code class="css">
 * {font-size: 100%; padding: 0; margin: 0;}
@@ -97,9 +97,9 @@ body { background-color:#210D00;font-family:helvetica,arial,sans-serif;font-size
 Finally, we come to [Ordered List][7]. This style is almost exactly like the what I use. This is because the two members of OL are both former lead developers of my department.
 
 <pre><code class="css">
-.wrapper††† ††† ††††{float:left; display:inline; width:940px;}
-.primary††† ††† ††† {float:left; display:inline; width:630px; border-left:320px solid transparent; margin:0 0 0 10px;}
-div#post_info h4††† {color:#C0BA8D; font-size:116%; margin:0 0 15px;}
+.wrapper            {float:left; display:inline; width:940px;}
+.primary            {float:left; display:inline; width:630px; border-left:320px solid transparent; margin:0 0 0 10px;}
+div#post_info h4    {color:#C0BA8D; font-size:116%; margin:0 0 15px;}
 </code></pre>
 
 I realize that some people style a certain way due to the editor used when cutting the site. For instance, I use [Coda][8] to code HTML/CSS. When it auto-completes a style, it will put a space between the colon and the value. I find this very annoying. Especially since editors such as [CSSEdit][9] (also in my Dock) has had a preference for default spacing for years. Hopefully their upcoming all-in-one editor, [Espresso][10], will have that as well (the current beta does not).
