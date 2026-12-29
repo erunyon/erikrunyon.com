@@ -47,7 +47,7 @@ If recent trends tell us anything, it’s that an increasing percentage of web u
 
 Two of the easiest way to test your newly crafted mobile view:
 
-* Opera 10′s small screen view (View > Small Screen)
+* Opera 10’s small screen view (View > Small Screen)
 * Switching your style view if Firefox using the <a href="http://chrispederick.com/work/web-developer/">Web Developer extension</a>. (CSS > Display CSS By Media Type)
 
 </div>

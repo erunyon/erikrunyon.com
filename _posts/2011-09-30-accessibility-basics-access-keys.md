@@ -17,7 +17,7 @@ Access keys are a very simple accessibility tool to implement. By doing so, it a
 
  
 
-This would allow a user to hit “control + 1″ (or “alt + 1″) on any page of your site to get back to the homepage.
+This would allow a user to hit “control + 1” (or “alt + 1”) on any page of your site to get back to the homepage.
 
 Now one of the difficulties with access keys is letting your users know they exist. One option is to add a title attribute alongside each accesskey, which could tip-off users when they mouse over the element for future reference, like so:
 
