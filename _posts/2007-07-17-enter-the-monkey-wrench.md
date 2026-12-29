@@ -10,7 +10,7 @@ Ok, change of plans everybody. For those of you who read my last post ([I think 
 
 Change of plans.<!-- more -->
 
-I recently accepted a position with the University of Notre Dame’s [Web Group][2]. I start Monday. They use Ruby on Rails. I’m a PHP programmer. You see where I’m going with this, right? So I’ve spent that past couple of weeks reading and going through RoR tutorials. It feels like the good ‘ol college days when you slack off for the entire semester and then try and cram just before finals. Well, I imagine that’s what it would feel like. I would never have done that myself. No sir. Much too committed to my college education was I.
+I recently accepted a position with the University of Notre Dame’s [Web Group][2]. I start Monday. They use Ruby on Rails. I’m a PHP programmer. You see where I’m going with this, right? So I’ve spent that past couple of weeks reading and going through RoR tutorials. It feels like the good ol’ college days when you slack off for the entire semester and then try and cram just before finals. Well, I imagine that’s what it would feel like. I would never have done that myself. No sir. Much too committed to my college education was I.
 
 Ahem.
 
