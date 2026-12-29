@@ -25,7 +25,7 @@ Lets face it. There are more devices out there than you can support with dedicat
 - [Hunny-Do](https://github.com/erunyon/hunny-do)
 - [AT&T Hotspots: Now with Advertising Injection](http://webpolicy.org/2015/08/25/att-hotspots-now-with-advertising-injection/)
 - [Let's Encrypt](https://letsencrypt.org/)
-- [Demo: Service Worker Image Override](https://demos.erikrunyon.com/sw-img-override/)
+- [Demo: Service Worker Image Override](/demos/sw-img-override/)
 - [Activate Service Workers Faster](https://davidwalsh.name/service-worker-claim)
 - [Dynamic Responsive Image Using WebP Images](http://deanhume.com/home/blogpost/service-workers--dynamic-responsive-images-using-webp-images/10132)
 - [Webpage Test: erikrunyon.com](http://www.webpagetest.org/result/160331_5S_NFH/)
