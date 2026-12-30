@@ -130,7 +130,7 @@
   }
   .site-header,
   .site-footer {grid-column:1/-1;}
-  .content {grid-column:1/2;}
+  .content {grid-column:1/2; min-width:0;}
   .sidebar {grid-column:2/3; grid-row:2/3; color:#777; border:none; background-color:rgba(255, 255, 255, 0.8);}
   .site-footer {text-align:left;}
     .org a {display:inline-block; margin:0 0.25em;}
