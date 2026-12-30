@@ -104,6 +104,11 @@
  * 3. Media Queries
  ************************************************************************************/
 
+/* Below 580px, where images don't float: beside a float this would split ordinary words */
+@media only screen and (max-width:36.24em) {
+  .content {overflow-wrap:break-word;}
+}
+
 /* 580px */
 @media only screen and (min-width:36.25em) {
   .content .alignleft {margin:0 2em 1em 0; float:left;}
