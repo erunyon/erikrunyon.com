@@ -19,9 +19,10 @@ self.addEventListener('fetch', event => {
   }
 
   if(request.headers.get('Accept').indexOf('image') !== -1){
-    let rand = (Math.floor(Math.random() * 200) + 200);
+    let widths = [200, 240, 280, 320, 360];
+    let rand = widths[Math.floor(Math.random() * widths.length)];
     event.respondWith(
-      fetch( 'https://www.placecage.com/c/' + rand + '/300', {mode: 'no-cors'} )
+      fetch( 'images/override-' + rand + 'x300.svg' )
     );
   }
 

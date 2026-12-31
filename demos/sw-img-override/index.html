@@ -17,10 +17,13 @@ for(i=0; i<=2; i++){
 }
 
 function loadImage(){
-  var rand = (Math.floor(Math.random() * 200) + 200);
+  var widths = [200, 240, 280, 320, 360];
+  var rand = widths[Math.floor(Math.random() * widths.length)];
   var img = document.createElement("img");
   console.log('Loading an image of width ' + rand);
-  img.src = 'https://placekitten.com/' + rand + '/300';
+  // The query string makes every URL unique, so the browser requests each image
+  // instead of reusing one already on the page (which would skip the service worker)
+  img.src = 'images/original-' + rand + 'x300.svg?' + Math.random();
   document.getElementById('images').appendChild(img);
 }
 
