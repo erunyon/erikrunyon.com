@@ -14,7 +14,7 @@ I recently accepted a position with the University of Notre Dame’s [Web Group]
 
 Ahem.
 
-But so far so good. As anybody who has studied both PHP and RoR knows, there are a lot of subtle and no so subtle differences. The absence of certain structures (curly braces, semi-colons, etc) are wreaking havoc on how I read the code. After so many years of reading and writing code in a specific way, it can be rather jarring when items you’ve trained yourself to watch for are no longer there.
+But so far so good. As anybody who has studied both PHP and RoR knows, there are a lot of subtle and not so subtle differences. The absence of certain structures (curly braces, semi-colons, etc) is wreaking havoc on how I read the code. After so many years of reading and writing code in a specific way, it can be rather jarring when items you’ve trained yourself to watch for are no longer there.
 
 No worries though. Like anything else, all these differences can be learned over time. In the middle of my glorious, supposed to be living it up in slacker-ville, summer. Ah well. I’ll see all of you Rails folks on the help boards. I’ll be the guy with no tan and word “NEWBIE” tattooed to his forehead. Your help will be greatly appreciated.
 
