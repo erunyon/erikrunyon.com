@@ -40,7 +40,7 @@ So what we have here is fairly basic. First off, the script is set to respond wi
   function(data) {
     // process data here
   }
-});</code></pre>
+);</code></pre>
 
 So there you have it. We can now consume remote XML data using javascript. If anyone more familiar with PhoneGap knows of an easier/better way of dealing with this kind of a problem, please share.
 
